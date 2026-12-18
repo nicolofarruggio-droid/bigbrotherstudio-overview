@@ -28,6 +28,22 @@ One shared record per client, kept up to date automatically, and a clear view of
 - Live transcription of client meetings with speaker recognition, a summary at the end, and on-demand answers drawn from the client's documents with sources.
 - AI import of a firm's full client list from Excel, with all client details, in a couple of minutes.
 
+## Screenshots
+
+Real screens of the product (the interface is in Italian), filled with invented demo data: the firm, people, clients and email addresses are fictional.
+
+**Owner dashboard.** Clients late on VAT and bookkeeping, dates still to set, tasks waiting for review, and each staff member's workload and email status.
+
+![Owner dashboard](screenshots/dashboard.png)
+
+**AI email summary in the client record.** An email from a client, read with read-only access, filed automatically with the documents sent and requested, the topics and a short summary.
+
+![AI summary of a client email](screenshots/ai-email-summary.png)
+
+**Email connection, privacy first.** Each person sees exactly what the AI can do (read client emails, write a summary) and what it can never do (send, draft, change, mark as read or delete emails). Emails from non-clients and attachments are never opened.
+
+![Email connection and AI permissions](screenshots/email-permissions.png)
+
 ## Results
 
 - **Used by 8 professional firms** (December 2026), the largest with 500+ clients and €600k+ revenue.
