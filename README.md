@@ -30,19 +30,19 @@ One shared record per client, kept up to date automatically, and a clear view of
 
 ## Screenshots
 
-Real screens of the product (the interface is in Italian), filled with invented demo data: the firm, people, clients and email addresses are fictional.
+Real screens of the product, filled with invented demo data: the firm, people, clients, documents and email addresses are fictional.
 
-**Owner dashboard.** Clients late on VAT and bookkeeping, dates still to set, tasks waiting for review, and each staff member's workload and email status.
+**Client list.** For each client, VAT and bookkeeping status over the last twelve months (missing months flagged in red, with how far behind), the staff member in charge, accounting type, handling difficulty and open tasks. Filters by team member, status and accounting type; clients can be imported from Excel.
 
-![Owner dashboard](screenshots/dashboard.png)
+![Client list with VAT and bookkeeping status](screenshots/client-list.png)
 
-**AI email summary in the client record.** An email from a client, read with read-only access, filed automatically with the documents sent and requested, the topics and a short summary.
+**Client communications, summarised automatically.** Emails read from a staff member's mailbox (read-only access, client emails only) and WhatsApp chats are filed in the client record with the documents attached, mentioned or requested, the topics, who said what and a short summary. Filter by channel or search across them.
 
-![AI summary of a client email](screenshots/ai-email-summary.png)
+![Automatic summaries of a client email and a WhatsApp chat](screenshots/communications.png)
 
-**Email connection, privacy first.** Each person sees exactly what the AI can do (read client emails, write a summary) and what it can never do (send, draft, change, mark as read or delete emails). Emails from non-clients and attachments are never opened.
+**Client meeting with "Find the answer".** The meeting is transcribed live with speaker labels. When the client asks a question, "Find the answer" replies from the client's own documents and shows the sources with page numbers and the quoted text.
 
-![Email connection and AI permissions](screenshots/email-permissions.png)
+![Live meeting transcript with an answer drawn from the client's documents](screenshots/meeting-find-the-answer.png)
 
 ## Results
 
