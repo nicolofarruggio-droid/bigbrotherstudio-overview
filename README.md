@@ -144,7 +144,7 @@ use.
 - **Product design:** a living specification with every rule, permission and acceptance criterion, written in plain language and kept up to date with each change.
 - **Development by directing AI coding agents:** I defined the product, the rules, the data model and the acceptance checks, and reviewed every change.
 - **Trust and compliance:** privacy notices for firms and staff, read-only mailbox design, and a full security review across five areas, which I led.
-- **Go-to-market:** onboarding of the first firms and the cost model for offering it to other firms.
+- **Go-to-market:** onboarding of the first firms and their teams.
 
 ## How it was built
 
